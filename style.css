@@ -1,0 +1,19 @@
+.banner {
+    background: url("image/smkn4tsm.jpeg") no-repeat center center;
+    background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 20%;
+    color: #fff;
+}
+
+.lingkaran {
+    width: 120px;            /* ukuran lingkaran */
+    height: 120px;          
+    border-radius: 50%;      /* bikin lingkaran */
+    background: linear-gradient(135deg, #0066ff, #0033cc);
+    display: filex;          /* biar isi lingkaran rapi */
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;          /* posisi lingkaran ke tengah */
+    color: white;
+}
